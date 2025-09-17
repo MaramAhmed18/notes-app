@@ -1,3 +1,171 @@
+.note-form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  box-shadow: 0 8px 32px rgba(33,150,243,0.12);
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  transition: box-shadow 0.3s, transform 0.3s;
+  animation: fadeInCard 0.7s;
+  border: 2px solid #2196f3;
+  border-bottom: 6px solid #ff9800;
+}
+
+.note-form-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: #2196f3;
+  letter-spacing: 0.5px;
+}
+
+.note-form .form-label {
+  font-weight: 500;
+  color: #2196f3;
+}
+/* Notes Table Styles */
+.notes-table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(33,150,243,0.10);
+  animation: fadeInCard 0.7s;
+}
+.notes-table th {
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.notes-table td {
+  border: none;
+  vertical-align: middle;
+  font-size: 1rem;
+}
+.notes-table tr {
+  transition: background 0.2s;
+}
+.notes-table tr.editing {
+  background: #e3f2fd;
+}
+.notes-table .btn-primary {
+  background: #2196f3;
+  border: none;
+  color: #fff;
+}
+.notes-table .btn-primary:hover {
+  background: #1769aa;
+}
+.notes-table .btn-warning {
+  background: #ff9800;
+  border: none;
+  color: #fff;
+}
+.notes-table .btn-warning:hover {
+  background: #e65100;
+}
+.note-form .invalid-feedback {
+  color: #e53e3e;
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+  font-weight: 500;
+  background: #fff5f5;
+  border-radius: 4px;
+  padding: 2px 8px;
+  box-shadow: 0 1px 4px rgba(229,62,62,0.07);
+}
+
+.note-form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  background: linear-gradient(135deg, #f8fafc 60%, #e3e6f3 100%);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  transition: box-shadow 0.3s, transform 0.3s;
+  animation: fadeInCard 0.7s;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  transition: box-shadow 0.3s, transform 0.3s;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+  border-radius: 16px;
+  animation: fadeInCard 0.7s;
+}
+.card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  transform: translateY(-2px) scale(1.02);
+}
+
+header.bg-primary {
+  background: #2196f3;
+  box-shadow: 0 2px 12px rgba(33,150,243,0.10);
+  border-bottom: 4px solid #ff9800;
+}
+
+.note-form-container:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.note-form-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: #2d3748;
+  letter-spacing: 0.5px;
+}
+
+.note-form .form-label {
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.note-form .form-control {
+  border-radius: 8px;
+  font-size: 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 0.5rem;
+}
+
+.note-form .form-control:focus {
+  border-color: #7f9cf5;
+  box-shadow: 0 0 0 2px #c3dafe;
+}
+
+.note-form .btn-primary {
+  width: 100%;
+  font-weight: 600;
+  background: #2196f3;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 0;
+  font-size: 1.1rem;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(33,150,243,0.08);
+}
+
+.note-form .btn-primary:hover {
+  background: #ff9800;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(102,126,234,0.15);
+}
+
+@media (max-width: 500px) {
+  .note-form-container {
+    max-width: 95vw;
+    padding: 1rem 0.5rem;
+  }
+  .note-form-title {
+    font-size: 1.2rem;
+  }
+}
 .App {
   text-align: center;
 }
@@ -26,6 +194,34 @@
 
 .App-link {
   color: #61dafb;
+}
+
+/* NoteForm custom styles */
+.note-form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+.note-form-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #343a40;
+}
+
+.note-form .form-label {
+  font-weight: 500;
+}
+
+.note-form .form-control {
+  border-radius: 6px;
+}
+
+.note-form .btn-primary {
+  width: 100%;
+  font-weight: 500;
 }
 
 @keyframes App-logo-spin {
